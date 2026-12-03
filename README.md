@@ -7,6 +7,13 @@
 ![Streamlit](https://img.shields.io/badge/Framework-Streamlit-red)
 ![Version](https://img.shields.io/badge/Version-1.0-purple)
 
+## Live Application
+
+[![Launch CN Quant Lab](https://img.shields.io/badge/Launch-CN%20Quant%20Lab-orange?style=for-the-badge)](https://cn-quant-lab.streamlit.app)
+
+Explore the interactive quantitative finance terminal directly
+from your browser. No local installation required.
+
 ### Quantitative Finance & Financial Markets Analytics Terminal
 
 **Python | Quantitative Finance | Derivatives Pricing | Risk Management | Trading Strategies**
