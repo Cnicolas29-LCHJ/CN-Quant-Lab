@@ -1,0 +1,52 @@
+name: CN Quant Lab - Quantitative Validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quantitative-validation:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-dev.txt
+          python -m pip check
+
+      - name: Validate Python syntax
+        run: python -m compileall -q engines components views app.py
+
+      - name: Run quantitative validation tests
+        run: |
+          python -m pytest tests -q \
+            --cov=engines \
+            --cov-branch \
+            --cov-report=term-missing \
+            --cov-report=html \
+            --cov-fail-under=100
+
+      - name: Upload coverage report
+        uses: actions/upload-artifact@v4
+        with:
+          name: quantitative-coverage-report
+          path: htmlcov/
