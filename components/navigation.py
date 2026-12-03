@@ -102,7 +102,7 @@ def render_navigation():
         st.divider()
 
         st.caption(
-            "CN QUANT LAB | TERMINAL V2.0"
+            "CN QUANT LAB | TERMINAL V1.0.0"
         )
 
     return st.session_state.active_command

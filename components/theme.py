@@ -7,7 +7,7 @@ import plotly.io as pio
 import plotly.graph_objects as go
 
 
-# CN QUANT LAB V3.0
+# CN QUANT LAB V1.0.0
 # INSTITUTIONAL DESIGN SYSTEM
 
 COLORS = {
@@ -211,7 +211,7 @@ def terminal_footer():
     st.markdown(
         """
         <div class="terminal-footer">
-            CN QUANT LAB V3.0 |
+            CN QUANT LAB V1.0.0 |
             INDEPENDENT QUANTITATIVE RESEARCH |
             EDUCATIONAL USE
         </div>

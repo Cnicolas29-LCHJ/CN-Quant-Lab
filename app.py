@@ -73,4 +73,4 @@ if active == "HOME":
 else:
     routes[active]()
 
-st.caption("CN QUANT LAB | RESEARCH TERMINAL V2.0")
+st.caption("CN QUANT LAB | RESEARCH TERMINAL V1.0.0")
