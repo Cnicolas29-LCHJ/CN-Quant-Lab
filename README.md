@@ -115,6 +115,26 @@ The financial engine test suite achieved 1,263 passing tests and 100% statement 
 
 Validation includes numerical consistency, pricing relationships, finite-difference sensitivities, stochastic reproducibility, portfolio accounting, risk factor attribution and backtesting integrity.
 
+## Terminal Showcase
+
+### Global Market Monitor
+![Market Monitor](docs/screenshots/01_market_monitor.png)
+
+### Black-Scholes Option Valuation
+![Option Valuation](docs/screenshots/02_option_pricing.png)
+
+### Implied Volatility Surface
+![Volatility Surface](docs/screenshots/03_volatility_surface.png)
+
+### Dynamic Delta Hedging
+![Delta Hedging](docs/screenshots/04_delta_hedging.png)
+
+### Portfolio Risk Analytics
+![Portfolio Risk](docs/screenshots/05_portfolio_risk.png)
+
+### Systematic Trading & Historical Backtesting
+![Backtesting](docs/screenshots/06_backtesting.png)
+
 ## Model Limitations
 
 - Black-Scholes assumes constant volatility and interest rates, with no dividends in the current implementation.
