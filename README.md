@@ -1,5 +1,12 @@
 # CN Quant Lab
 
+[![Build](https://github.com/Cnicolas29-LCHJ/CN-Quant-Lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Cnicolas29-LCHJ/CN-Quant-Lab/actions/workflows/ci.yml)
+![Tests](https://img.shields.io/badge/tests-1263%20passed-brightgreen)
+![Coverage](https://img.shields.io/badge/engine%20coverage-100%25-brightgreen)
+![Python](https://img.shields.io/badge/Python-3.14-blue)
+![Streamlit](https://img.shields.io/badge/Framework-Streamlit-red)
+![Version](https://img.shields.io/badge/Version-1.0-purple)
+
 ### Quantitative Finance & Financial Markets Analytics Terminal
 
 **Python | Quantitative Finance | Derivatives Pricing | Risk Management | Trading Strategies**
