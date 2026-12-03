@@ -135,6 +135,21 @@ Validation includes numerical consistency, pricing relationships, finite-differe
 ### Systematic Trading & Historical Backtesting
 ![Backtesting](docs/screenshots/06_backtesting.png)
 
+
+## Scientific Documentation
+
+CN Quant Lab includes an extensive scientific
+methodology covering all eleven quantitative engines.
+
+The documentation contains mathematical derivations,
+financial theory, numerical methods, implementation
+details, validation procedures and model limitations.
+
+**11 scientific chapters | 15,000+ lines of documentation**
+
+[Explore the Scientific Methodology](docs/methodology/README.md)
+
+
 ## Model Limitations
 
 - Black-Scholes assumes constant volatility and interest rates, with no dividends in the current implementation.
