@@ -1,0 +1,580 @@
+
+/* =========================================
+   CN QUANT LAB
+   BLOOMBERG-INSPIRED DESIGN SYSTEM
+   ========================================= */
+
+:root {
+    --background: #080808;
+    --panel: #141414;
+    --border: #303030;
+    --orange: #FF9900;
+    --text: #D8D8D8;
+    --muted: #858585;
+    --positive: #00D060;
+    --negative: #FF4141;
+}
+
+/* GLOBAL TYPOGRAPHY */
+
+html, body, .stApp {
+    background-color: var(--background);
+    color: var(--text);
+}
+
+.stApp,
+.stMarkdown,
+.stText,
+input,
+textarea,
+button,
+[data-testid="stMetricValue"],
+[data-testid="stMetricLabel"] {
+    font-family: "SF Mono", Menlo, Monaco,
+                 Consolas, monospace !important;
+}
+
+/* MAIN WORKSPACE */
+
+[data-testid="stMainBlockContainer"] {
+    max-width: 100% !important;
+    padding: 1.5rem 1.8rem 1rem 1.8rem !important;
+}
+
+[data-testid="stVerticalBlock"] {
+    gap: 0.65rem !important;
+}
+
+/* HEADINGS */
+
+h1 {
+    color: var(--orange) !important;
+    font-size: 24px !important;
+    font-weight: 500 !important;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+h2 {
+    color: var(--orange) !important;
+    font-size: 18px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.5px;
+}
+
+h3 {
+    color: var(--orange) !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    text-transform: uppercase;
+}
+
+p, label {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+}
+
+/* SIDEBAR */
+
+[data-testid="stSidebar"] {
+    background-color: #101010 !important;
+    border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: var(--orange) !important;
+}
+
+[data-testid="stSidebar"] label {
+    font-size: 11px !important;
+}
+
+/* METRIC PANELS */
+
+[data-testid="stMetric"] {
+    background-color: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 2px solid var(--orange);
+    border-radius: 0 !important;
+    padding: 10px 12px !important;
+    min-height: 76px;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--muted) !important;
+    font-size: 10px !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--orange) !important;
+    font-size: 23px !important;
+    font-weight: 400 !important;
+    font-variant-numeric: tabular-nums;
+}
+
+[data-testid="stMetricDelta"] {
+    font-size: 11px !important;
+}
+
+/* BUTTONS */
+
+.stButton > button,
+.stDownloadButton > button {
+    background-color: #191919 !important;
+    color: var(--orange) !important;
+    border: 1px solid #665020 !important;
+    border-radius: 0 !important;
+    font-size: 11px !important;
+    font-weight: 500 !important;
+    min-height: 32px !important;
+    padding: 4px 12px !important;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background-color: var(--orange) !important;
+    color: #080808 !important;
+}
+
+/* INPUT FIELDS */
+
+[data-baseweb="input"],
+[data-baseweb="select"] > div,
+[data-baseweb="textarea"] {
+    background-color: #19160F !important;
+    border: 1px solid #403522 !important;
+    border-radius: 0 !important;
+}
+
+input {
+    color: var(--orange) !important;
+    font-size: 12px !important;
+}
+
+[data-baseweb="select"] {
+    font-size: 12px !important;
+}
+
+/* SLIDERS */
+
+[data-testid="stSlider"] {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+[data-testid="stSlider"] label {
+    font-size: 11px !important;
+}
+
+/* NAVIGATION TABS */
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 2px;
+    background-color: #101010;
+    border-bottom: 1px solid var(--orange);
+}
+
+.stTabs [data-baseweb="tab"] {
+    background-color: #181818;
+    border-radius: 0 !important;
+    padding: 7px 12px !important;
+    font-size: 11px !important;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: var(--orange) !important;
+    color: #000000 !important;
+}
+
+/* CHART PANELS */
+
+[data-testid="stPlotlyChart"] {
+    border: 1px solid var(--border);
+    background-color: var(--background);
+    padding: 4px;
+}
+
+/* DATA TABLES */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 0 !important;
+}
+
+/* EXPANDERS */
+
+[data-testid="stExpander"] {
+    border: 1px solid var(--border);
+    border-radius: 0 !important;
+    background-color: var(--panel);
+}
+
+/* ALERTS */
+
+[data-testid="stAlert"] {
+    border-radius: 0 !important;
+    font-size: 11px !important;
+}
+
+/* SEPARATORS */
+
+hr {
+    border-color: var(--border) !important;
+    margin: 0.7rem 0 !important;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+
+::-webkit-scrollbar-track {
+    background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #414141;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--orange);
+}
+
+/* CUSTOM TERMINAL COMPONENTS */
+
+.terminal-header {
+    background: #080808;
+    border-bottom: 2px solid #FF9900;
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.terminal-brand {
+    color: #FF9900;
+    font-size: 23px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+.terminal-status {
+    color: #00D060;
+    font-size: 10px;
+}
+
+.terminal-bar {
+    background: #FF9900;
+    color: #000000;
+    padding: 5px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.terminal-footer {
+    color: #858585;
+    background: #141414;
+    border-top: 1px solid #303030;
+    padding: 6px 10px;
+    font-size: 10px;
+}
+
+/* =========================================
+   CN QUANT LAB V3.0
+   INSTITUTIONAL TERMINAL REFINEMENT
+   ========================================= */
+
+:root {
+    --background: #090909;
+    --panel: #101010;
+    --border: #292929;
+    --orange: #FF9900;
+    --text: #D0D0D0;
+    --muted: #929292;
+    --positive: #00C978;
+    --negative: #FF5050;
+}
+
+/* COMPACT WORKSPACE */
+
+[data-testid="stMainBlockContainer"] {
+    max-width: 100% !important;
+    padding: 1rem 1.2rem 0.6rem !important;
+}
+
+[data-testid="stVerticalBlock"] {
+    gap: 0.4rem !important;
+}
+
+[data-testid="stHorizontalBlock"] {
+    gap: 0.5rem !important;
+}
+
+[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
+/* REFINED TYPOGRAPHY */
+
+.stApp,
+.stMarkdown,
+.stText,
+input,
+textarea,
+button {
+    font-family: "SF Mono", Menlo, Monaco,
+                 monospace !important;
+    font-weight: 400 !important;
+}
+
+h1 {
+    font-size: 20px !important;
+    font-weight: 400 !important;
+    letter-spacing: 1.5px !important;
+}
+
+h2 {
+    font-size: 15px !important;
+    font-weight: 400 !important;
+}
+
+h3, h4 {
+    color: var(--orange) !important;
+    font-size: 11px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.7px !important;
+    text-transform: uppercase;
+}
+
+p, label {
+    font-size: 11px !important;
+    line-height: 1.4 !important;
+}
+
+[data-testid="stCaptionContainer"] p {
+    color: var(--muted) !important;
+    font-size: 10px !important;
+}
+
+/* COMPACT SIDEBAR */
+
+[data-testid="stSidebar"] {
+    width: 220px !important;
+    min-width: 220px !important;
+    background-color: #0D0D0D !important;
+    border-right: 1px solid #303030;
+}
+
+[data-testid="stSidebarContent"] {
+    padding: 0 !important;
+}
+
+[data-testid="stSidebarUserContent"] {
+    padding: 1.1rem 0.65rem !important;
+}
+
+[data-testid="stSidebar"]
+[data-testid="stVerticalBlock"] {
+    gap: 0.22rem !important;
+}
+
+[data-testid="stSidebar"] h4 {
+    color: #999999 !important;
+    font-size: 10px !important;
+    font-weight: 400 !important;
+    margin-top: 8px !important;
+    margin-bottom: 2px !important;
+    letter-spacing: 0.8px;
+}
+
+/* TERMINAL NAVIGATION */
+
+[data-testid="stSidebar"] .stButton > button {
+    background: transparent !important;
+    color: #D0D0D0 !important;
+    border: 1px solid transparent !important;
+    border-left: 2px solid transparent !important;
+    border-radius: 0 !important;
+    min-height: 27px !important;
+    padding: 3px 8px !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+}
+
+[data-testid="stSidebar"] .stButton > button p {
+    font-size: 10px !important;
+    font-weight: 400 !important;
+}
+
+[data-testid="stSidebar"]
+button[kind="primary"] {
+    background: #21180B !important;
+    color: #FF9900 !important;
+    border-left: 2px solid #FF9900 !important;
+}
+
+[data-testid="stSidebar"] .stButton > button:hover {
+    background: #1B1B1B !important;
+    color: #FF9900 !important;
+    border-left: 2px solid #FF9900 !important;
+}
+
+/* COMMAND LINE */
+
+[data-testid="stSidebar"] [data-testid="stForm"] {
+    border: 1px solid #303030 !important;
+    border-radius: 0 !important;
+    padding: 8px !important;
+    background: #080808 !important;
+}
+
+/* MARKET INDICATORS */
+
+[data-testid="stMetric"] {
+    background: #101010 !important;
+    border: 1px solid #292929 !important;
+    border-left: 1px solid #FF9900 !important;
+    padding: 7px 9px !important;
+    min-height: 55px !important;
+    border-radius: 0 !important;
+}
+
+[data-testid="stMetricLabel"] p {
+    font-size: 9px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.8px;
+    color: #929292 !important;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 19px !important;
+    font-weight: 400 !important;
+    color: #FFB347 !important;
+    letter-spacing: -0.5px;
+}
+
+[data-testid="stMetricDelta"] {
+    font-size: 10px !important;
+    font-weight: 400 !important;
+}
+
+/* BUTTONS */
+
+.stButton > button,
+.stDownloadButton > button,
+[data-testid="stFormSubmitButton"] button {
+    min-height: 28px !important;
+    padding: 3px 9px !important;
+    border-radius: 0 !important;
+    font-weight: 400 !important;
+    font-size: 10px !important;
+}
+
+/* INPUTS */
+
+[data-baseweb="input"],
+[data-baseweb="select"] > div,
+[data-baseweb="textarea"] {
+    background-color: #111111 !important;
+    border: 1px solid #333333 !important;
+    border-radius: 0 !important;
+}
+
+input {
+    font-size: 11px !important;
+    font-weight: 400 !important;
+}
+
+[data-testid="stNumberInput"] button {
+    border-radius: 0 !important;
+}
+
+/* FINANCIAL CHARTS */
+
+[data-testid="stPlotlyChart"] {
+    background: #090909 !important;
+    border: 1px solid #292929 !important;
+    border-radius: 0 !important;
+    padding: 2px !important;
+}
+
+/* DATA TABLES */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #292929 !important;
+    border-radius: 0 !important;
+}
+
+/* ALERTS AND EXPANDERS */
+
+[data-testid="stAlert"] {
+    border-radius: 0 !important;
+    padding: 7px 10px !important;
+}
+
+[data-testid="stExpander"] {
+    background: #0E0E0E !important;
+    border: 1px solid #292929 !important;
+}
+
+hr {
+    margin: 0.4rem 0 !important;
+    border-color: #292929 !important;
+}
+
+/* TERMINAL IDENTITY */
+
+.terminal-header {
+    padding: 5px 0 7px !important;
+    border-bottom: 1px solid #FF9900 !important;
+}
+
+.terminal-brand {
+    font-size: 19px !important;
+    font-weight: 400 !important;
+    letter-spacing: 2px !important;
+}
+
+.terminal-status {
+    font-size: 9px !important;
+    letter-spacing: 0.5px;
+}
+
+.terminal-bar {
+    padding: 4px 8px !important;
+    font-size: 9px !important;
+    font-weight: 500 !important;
+    letter-spacing: 1px !important;
+}
+
+.terminal-footer {
+    font-size: 9px !important;
+    padding: 4px 8px !important;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+button:focus-visible,
+input:focus-visible {
+    outline: 1px solid #FF9900 !important;
+    outline-offset: 2px;
+}
+
+/* RESPONSIVE LAYOUT */
+
+@media (max-width: 768px) {
+    [data-testid="stMainBlockContainer"] {
+        padding: 1rem 0.6rem !important;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 16px !important;
+    }
+}

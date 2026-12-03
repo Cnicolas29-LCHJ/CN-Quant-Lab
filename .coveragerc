@@ -1,0 +1,14 @@
+[run]
+branch = True
+source = engines
+
+[report]
+show_missing = True
+precision = 2
+
+exclude_also =
+    if __name__ == .__main__.:
+
+[html]
+directory = htmlcov
+title = CN Quant Lab - Code Coverage Report

@@ -1,0 +1,58 @@
+# =====================================
+# CN QUANT LAB
+# Git repository exclusions
+# =====================================
+
+# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.coverage_html/
+
+# Development tools
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Confidential information
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+credentials.json
+*.pem
+*.key
+
+# Local backups
+migration_backup/
+backup/
+backups/
+*.bak
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
